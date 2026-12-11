@@ -1,6 +1,6 @@
 import {HashRouter, Route, Routes} from 'react-router-dom';
 import Header from './components/Header';
-import Home from './pages/Home';;
+import Home from './pages/Home';
 import Work from './pages/Work';
 import Resume from './pages/Resume';
 import About from './pages/About';
