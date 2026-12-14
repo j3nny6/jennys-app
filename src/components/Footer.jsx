@@ -1,8 +1,8 @@
 function Footer() {
   return (
     <footer className="bg-gray-900 text-white p-6 text-center">
-      <p className="font-bold">Your Name</p>
-      <p>yourname@ousd.org</p>
+      <p className="font-bold">Jenny Wang</p>
+      <p>s_jenny.wang@ousd.org</p>
       <a href="https://github.com/j3nny6">GitHub</a>
     </footer>
   )

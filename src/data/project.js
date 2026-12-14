@@ -4,8 +4,8 @@ const projects = [
     date: "Nov 2026",
     description: "A choose your own adventure built in HTML.",
     image: "images/mystery-game.png",
-    link: "https://your-live-link-here",
-    repo: "https://github.com/your-username/mystery-game"
+    link: "https://j3nny6.github.io/sg/",
+    repo: "https://github.com/j3nny6/sg.git"
   },
   {
     title: "Bio Page",
