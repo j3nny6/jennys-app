@@ -4,6 +4,7 @@ import Home from './pages/Home';
 import Work from './pages/Work';
 import Resume from './pages/Resume';
 import About from './pages/About';
+import Footer from './components/Footer';       
 import './index.css'
 
 function App() {
@@ -17,6 +18,7 @@ function App() {
        <Route path="/resume"element={<Resume/>}/>
       </Routes>
       </Header>
+      <Footer />
     </HashRouter>
   )
 }
