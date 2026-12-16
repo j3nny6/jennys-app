@@ -10,15 +10,14 @@ import './index.css'
 function App() {
   return (
     <HashRouter>
-      <Header>
+      <Header/>
       <Routes>
        <Route path="/"element={<Home/>}/>
        <Route path="/about"element={<About/>}/>
        <Route path="/work"element={<Work/>}/>
        <Route path="/resume"element={<Resume/>}/>
       </Routes>
-      </Header>
-      <Footer />
+      <Footer/>
     </HashRouter>
   )
 }
